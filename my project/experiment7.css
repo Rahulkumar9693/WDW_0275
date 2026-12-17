@@ -1,52 +1,46 @@
-/* Basic styling */
+
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
-/* Navigation bar */
-.inline-block-menu {
-    background-color: #222;
-    padding: 15px 30px;
+body {
+    background-color: #aaa;
+    font-family: Georgia, serif;
 }
 
-/* Logo */
-.logo {
+.container {
+    width: 85%;
+    border: 2px solid black;
+    padding: 6px;
+    margin: 40px auto;
+    min-height: 190px;
+}
+
+header {
+    background-color: #888;
+    text-align: center;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+header span {
+    color: brown;
+}
+
+nav a {
     display: inline-block;
-    color: white;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-/* Navigation links */
-.nav-links {
-    float: right;
-    list-style: none;
-}
-
-/* List items */
-.nav-links li {
-    display: inline-block;
-    margin-left: 25px;
-}
-
-/* Anchor links */
-.nav-links a {
     text-decoration: none;
-    color: white;
-    font-size: 18px;
-    padding: 8px 12px;
+    padding: 10px 6px;
+    margin-right: 5px;
+    margin-bottom: 8px;
 }
 
-/* Hover effect */
-.nav-links a:hover {
-    background-color: orange;
-    color: black;
-    border-radius: 5px;
+.main-menu a {
+    background-color: #789ca2;
+    color: #333;
 }
 
-/* Clear float */
-.clear {
-    clear: both;
+.dashboard-menu a {
+    background-color: #55a05a;
+    color: #222;
 }
